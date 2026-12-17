@@ -3,104 +3,152 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#fff3f7">
-  <meta name="description" content="Peri VIP Nail Studio. Özenli manikür, zarif tırnak tasarımları ve kişiye özel butik bakım deneyimi.">
+  <meta name="theme-color" content="#fcf7f5">
+  <meta name="description" content="Peri VIP Nail Studio. Tarihini seç, kendine özel bakımını planla.">
   <meta name="robots" content="noindex, follow">
-  <meta property="og:title" content="Peri VIP Nail Studio — Biraz renk, biraz mutluluk.">
-  <meta property="og:description" content="Butik nail studio deneyimini keşfet.">
+  <meta property="og:title" content="Peri VIP Nail Studio — Zamanın sana ait.">
+  <meta property="og:description" content="Butik nail studio randevu deneyimi.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/pastel-hero.webp">
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="stylesheet" href="assets/fonts.css">
-  <link rel="stylesheet" href="styles.css">
-  <title>Peri VIP Nail Studio | Butik Tırnak Stüdyosu</title>
+  <link rel="stylesheet" href="styles.css?v=atelier-06">
+  <title>Peri VIP Nail Studio | Randevunu Planla</title>
 </head>
 <body>
-  <a class="skip-link" href="#main">İçeriğe geç</a>
+  <a class="skip-link" href="#booking">Randevu ekranına geç</a>
   <header class="site-header" id="top">
     <div class="header-inner">
       <a href="#top" class="brand" aria-label="Peri VIP Nail Studio ana sayfa">
-        <img src="assets/peri-logo.webp" alt="" width="58" height="58">
-        <span class="brand-type"><span>PERI</span><small>VIP NAIL STUDIO</small></span>
+        <img src="assets/peri-logo.webp" alt="" width="54" height="54">
+        <span class="brand-type"><strong>PERI</strong><small>VIP NAIL STUDIO</small></span>
       </a>
       <nav class="desktop-nav" aria-label="Ana menü">
-        <a href="#experience">Stüdyo</a><a href="#services">Hizmetler</a><a href="#inspiration">İlham</a>
+        <a aria-current="page" href="#booking">Randevu</a>
+        <a href="#services">Hizmetler</a>
+        <a href="#inspiration">İlham</a>
+        <a href="#experience">Stüdyo</a>
       </nav>
-      <a href="#booking" class="button button-primary header-cta">Randevu al <span aria-hidden="true">↗</span></a>
+      <a href="#booking" class="header-link">Randevunu planla <span aria-hidden="true">↗</span></a>
       <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobile-nav" type="button"><span></span><span></span></button>
     </div>
     <nav class="mobile-nav" id="mobile-nav" aria-label="Mobil menü" hidden>
-      <a href="#experience">Stüdyo</a><a href="#services">Hizmetler</a><a href="#inspiration">İlham</a><a href="#booking">Randevu al <span aria-hidden="true">↗</span></a>
+      <a href="#booking">Randevu <span aria-hidden="true">↗</span></a><a href="#services">Hizmetler</a><a href="#inspiration">İlham</a><a href="#experience">Stüdyo</a>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <picture class="hero-media">
-        <source media="(max-width: 650px)" srcset="assets/pastel-hero-mobile.webp">
-        <img src="assets/pastel-hero.webp" alt="Pudra pembe saten üzerinde pastel manikürlü eller" width="1774" height="887" fetchpriority="high">
-      </picture>
-      <div class="hero-shade"></div>
-      <div class="hero-inner">
-        <p class="eyebrow hero-eyebrow"><span></span> BUTİK NAIL STUDIO</p>
-        <h1 id="hero-title">Biraz renk,<br><em>biraz mutluluk.</em></h1>
-        <p class="hero-description">Kendine tatlı bir mola ver. Tırnaklarında sevdiğin renkler, stilinde sana özel küçük dokunuşlar.</p>
-        <div class="hero-actions">
-          <a href="#booking" class="button button-gold">Randevunu planla <span aria-hidden="true">↗</span></a>
-          <a href="#services" class="hero-link">Hizmetleri keşfet <span aria-hidden="true">↓</span></a>
+    <section class="appointment-scene" aria-label="Peri randevu deneyimi">
+      <div class="scene-image">
+        <picture class="scene-picture">
+          <source media="(max-width: 760px)" srcset="assets/pastel-hero.webp">
+          <img src="assets/pastel-hero-mobile.webp" alt="İnci detaylı pudra pembe manikür ve yumuşak saten" width="974" height="887" fetchpriority="high">
+        </picture>
+        <div class="scene-shade"></div>
+        <div class="scene-copy">
+          <p class="kicker"><span class="tiny-star" aria-hidden="true">✧</span> PERI VIP NAIL STUDIO</p>
+          <p class="scene-title">Zamanın<br><em>sana ait.</em></p>
+          <p class="scene-subtitle">Biraz renk, biraz özen. Tamamen sen.</p>
         </div>
       </div>
-      <a href="#experience" class="hero-scroll" aria-label="Stüdyo deneyimine ilerle">KEŞFET <span></span></a>
-      
+
+      <div id="booking" class="booking" aria-labelledby="booking-title">
+        <div class="booking-content">
+          <div class="booking-heading">
+            <p class="kicker booking-kicker">RANDEVU PLANLAMA</p>
+            <h1 id="booking-title">Kendine bir <em>an ayır.</em></h1>
+            <p class="booking-intro">Önce sana uygun günü seç, sonra bakımını planlayalım.</p>
+          </div>
+
+          <ol class="steps" aria-label="Randevu adımları">
+            <li class="step active" data-indicator="1" aria-current="step"><span class="step-number">1</span><span>Tarih</span></li>
+            <li class="step" data-indicator="2"><span class="step-number">2</span><span>İşlem</span></li>
+            <li class="step" data-indicator="3"><span class="step-number">3</span><span>Saat</span></li>
+            <li class="step" data-indicator="4"><span class="step-number">4</span><span>Özet</span></li>
+          </ol>
+          <form id="appointment-form" novalidate>
+            <div class="booking-step" data-step="1">
+              <h2 class="step-title" tabindex="-1">Hangi gün sana uygun?</h2>
+              <div class="calendar-nav">
+                <button type="button" id="month-prev" class="calendar-arrow" aria-label="Önceki ay">‹</button>
+                <strong id="month-label" aria-live="polite"></strong>
+                <button type="button" id="month-next" class="calendar-arrow" aria-label="Sonraki ay">›</button>
+              </div>
+              <div class="calendar-days" aria-hidden="true"><span>Pzt</span><span>Sal</span><span>Çar</span><span>Per</span><span>Cum</span><span>Cmt</span><span>Paz</span></div>
+              <div class="calendar-grid" id="day-options" role="group" aria-label="Randevu tarihi"></div>
+              <p class="selection-note" id="date-selection" aria-live="polite">Takvimden bir tarih seç.</p>
+            </div>
+
+            <div class="booking-step" data-step="2" hidden>
+              <p class="step-context" id="service-context"></p>
+              <h2 class="step-title" tabindex="-1">Hangi işlemi istersin?</h2>
+              <fieldset class="booking-services">
+                <legend class="sr-only">Yapılacak işlemi seç</legend>
+                <label><input type="radio" name="service" value="manicure"><img src="assets/blush.webp" alt="" width="68" height="68"><span class="service-choice"><strong>Manikür</strong><small>Doğal tırnaklara özenli bakım</small></span><span class="radio-mark" aria-hidden="true"></span></label>
+                <label><input type="radio" name="service" value="gel"><img src="assets/lavender.webp" alt="" width="68" height="68"><span class="service-choice"><strong>Kalıcı Oje</strong><small>Parlaklık ve sevdiğin renkler</small></span><span class="radio-mark" aria-hidden="true"></span></label>
+                <label><input type="radio" name="service" value="extension"><img src="assets/pastel-french.webp" alt="" width="68" height="68"><span class="service-choice"><strong>Protez Tırnak</strong><small>Kişiye özel form ve uzunluk</small></span><span class="radio-mark" aria-hidden="true"></span></label>
+                <label><input type="radio" name="service" value="art"><img src="assets/petal.webp" alt="" width="68" height="68"><span class="service-choice"><strong>Nail Art</strong><small>Renkler, desenler ve ince detaylar</small></span><span class="radio-mark" aria-hidden="true"></span></label>
+              </fieldset>
+              <p class="selected-look" id="selected-look" hidden></p>
+            </div>
+
+            <div class="booking-step" data-step="3" hidden>
+              <p class="step-context" id="time-context"></p>
+              <h2 class="step-title" tabindex="-1">Saatini seç.</h2>
+              <p class="step-description">Gün içindeki örnek randevu saatlerinden birini seç.</p>
+              <div class="time-slots" id="time-options" role="group" aria-label="Randevu saati"></div>
+              <p class="selection-note" id="time-selection" aria-live="polite">Bir saat seç.</p>
+            </div>
+
+            <div class="booking-step" data-step="4" hidden>
+              <h2 class="step-title" tabindex="-1">Randevu planın.</h2>
+              <dl class="booking-summary">
+                <div><dt>Tarih</dt><dd id="summary-date">—</dd></div>
+                <div><dt>İşlem</dt><dd id="summary-service">—</dd></div>
+                <div><dt>Saat</dt><dd id="summary-time">—</dd></div>
+                <div id="summary-look-row" hidden><dt>İlham</dt><dd id="summary-look">—</dd></div>
+              </dl>
+              <p class="preview-notice">Bu bir tasarım ön izlemesidir. Bilgilerin stüdyoya iletilmez ve randevu oluşturulmaz.</p>
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+            <div class="booking-controls">
+              <button type="button" class="back-button" id="back-step" hidden>← Geri</button>
+              <button type="button" class="button primary-button" id="next-step"><span id="next-label">İşlem seç</span><span aria-hidden="true">↗</span></button>
+              <button type="button" class="button primary-button" id="reset-booking" hidden>Yeniden planla <span aria-hidden="true">↗</span></button>
+            </div>
+          </form>
+          <p class="booking-status"><span class="status-dot"></span> Ön izleme · Gerçek randevu alımı henüz açılmadı.</p>
+        </div>
+      </div>
     </section>
 
-    <section class="experience section-wrap" id="experience" aria-labelledby="experience-title">
-      <div class="experience-copy reveal">
-        <p class="eyebrow"><span></span> PERI DENEYİMİ</p>
-        <h2 id="experience-title">Kendine ait<br><em>güzel bir an.</em></h2>
-        <p>Her stilin kendine özgü bir hikâyesi var. Peri’de amacımız, o hikâyeyi kişisel dokunuşlarla tamamlayan sakin, özenli ve butik bir bakım deneyimi sunmak.</p>
-        <a class="text-link" href="#services">Bakım ritüelini seç <span aria-hidden="true">↗</span></a>
+    <section id="services" class="services editorial-wrap" aria-labelledby="services-title">
+      <div class="section-intro reveal">
+        <p class="kicker">BAKIM &amp; TASARIM</p>
+        <h2 id="services-title">Her dokunuşta <em>sen.</em></h2>
+        <p>Stiline uygun bakım ritüelini keşfet.</p>
       </div>
-      <div class="experience-media reveal">
-        <img src="assets/pastel-french.webp" alt="İnce beyaz uçlu klasik French manikür" loading="lazy" width="656" height="600">
-        <div class="image-label"><span>THE PERI EDIT</span><span>İncelik &amp; özen</span></div>
+      <div class="service-editorial">
+        <figure class="service-image reveal">
+          <img src="assets/pastel-french.webp" alt="Doğal, ince beyaz French manikür" width="656" height="600" loading="lazy">
+          <figcaption>Milky French</figcaption>
+        </figure>
+        <div class="service-list reveal">
+          <article><div><h3>Manikür</h3><p>Doğal tırnaklarına özenli bakım.</p></div><a href="#booking" aria-label="Manikür için tarih seç">↗</a></article>
+          <article><div><h3>Kalıcı Oje</h3><p>Renk, parlaklık ve kişisel stil.</p></div><a href="#booking" aria-label="Kalıcı oje için tarih seç">↗</a></article>
+          <article><div><h3>Protez Tırnak</h3><p>Sana özel form ve zarif uzunluk.</p></div><a href="#booking" aria-label="Protez tırnak için tarih seç">↗</a></article>
+          <article><div><h3>Nail Art</h3><p>İnce detaylarla özgün tasarımlar.</p></div><a href="#booking" aria-label="Nail art için tarih seç">↗</a></article>
+        </div>
       </div>
+      <p class="section-note">Hizmetler ön izlemedir; kesin menü ve fiyatlar açılışta duyurulacaktır.</p>
     </section>
 
-    <section id="services" class="services section-wrap" aria-labelledby="services-title">
-      <div class="section-heading reveal">
-        <div><p class="eyebrow"><span></span> BAKIM &amp; TASARIM</p><h2 id="services-title">Sana ait bir <em>dokunuş.</em></h2></div>
-        <p>Doğal ve sade çizgilerden dikkat çekici tasarımlara, stiline uygun bir deneyim seç.</p>
-      </div>
-      <div class="service-grid">
-        <article class="service-card reveal">
-          <button type="button" class="service-visual" data-service="manicure" aria-label="Manikür hizmetini seç"><img src="assets/blush.webp" loading="lazy" alt="Pudra pembe doğal manikür" width="656" height="599"><span class="service-arrow" aria-hidden="true">↗</span></button>
-          <div class="service-body"><h3>Manikür</h3><p>Doğal tırnaklara özenli bakım.</p><button type="button" class="text-link" data-service="manicure">Seç ve planla <span aria-hidden="true">↗</span></button></div>
-        </article>
-        <article class="service-card reveal">
-          <button type="button" class="service-visual" data-service="gel" aria-label="Kalıcı oje hizmetini seç"><img src="assets/lavender.webp" loading="lazy" alt="Pastel lavanta kalıcı oje görünümü" width="656" height="599"><span class="service-arrow" aria-hidden="true">↗</span></button>
-          <div class="service-body"><h3>Kalıcı Oje</h3><p>Renk, parlaklık ve kişisel stil.</p><button type="button" class="text-link" data-service="gel">Seç ve planla <span aria-hidden="true">↗</span></button></div>
-        </article>
-        <article class="service-card reveal">
-          <button type="button" class="service-visual" data-service="extension" aria-label="Protez tırnak hizmetini seç"><img src="assets/pastel-french.webp" loading="lazy" alt="Almond formlu French tırnak görünümü" width="656" height="600"><span class="service-arrow" aria-hidden="true">↗</span></button>
-          <div class="service-body"><h3>Protez Tırnak</h3><p>Sana özel form ve zarif uzunluk.</p><button type="button" class="text-link" data-service="extension">Seç ve planla <span aria-hidden="true">↗</span></button></div>
-        </article>
-        <article class="service-card reveal">
-          <button type="button" class="service-visual" data-service="art" aria-label="Nail art hizmetini seç"><img src="assets/petal.webp" loading="lazy" alt="Pastel çiçek detaylı nail art görünümü" width="656" height="600"><span class="service-arrow" aria-hidden="true">↗</span></button>
-          <div class="service-body"><h3>Nail Art</h3><p>İnce detaylarla özgün tasarımlar.</p><button type="button" class="text-link" data-service="art">Seç ve planla <span aria-hidden="true">↗</span></button></div>
-        </article>
-      </div>
-      <p class="section-note">Hizmet seçenekleri tasarım ön izlemesidir; kesin menü ve fiyatlar açılışta duyurulacaktır.</p>
-    </section>
-
-    <section class="editorial-band" aria-label="Peri'nin stil yaklaşımı">
-      <div class="band-content"><span class="band-line"></span><p>Renklerinle<br><em>kendin ol.</em></p><span class="band-line"></span></div>
-    </section>
-
-    <section class="inspiration section-wrap" id="inspiration" aria-labelledby="inspiration-title">
-      <div class="section-heading reveal">
-        <div><p class="eyebrow"><span></span> THE PERI EDIT</p><h2 id="inspiration-title">İlham <em>koleksiyonu.</em></h2></div>
-        <p>Bir sonraki bakımında denemek isteyebileceğin dört farklı stil.</p>
+    <section class="inspiration editorial-wrap" id="inspiration" aria-labelledby="inspiration-title">
+      <div class="section-intro reveal">
+        <p class="kicker">İLHAM KOLEKSİYONU</p>
+        <h2 id="inspiration-title">Renklerin <em>hikâyesi.</em></h2>
+        <p>Bir sonraki bakımına ilham veren stiller.</p>
       </div>
       <div class="filter-bar" role="group" aria-label="İlham stillerini filtrele">
         <button type="button" class="filter active" aria-pressed="true" data-filter="all">Tümü</button>
@@ -109,79 +157,48 @@
         <button type="button" class="filter" aria-pressed="false" data-filter="art">Nail Art</button>
       </div>
       <div id="gallery" class="gallery-grid">
-        <button type="button" class="gallery-card" data-category="classic" data-look="blush" data-title="Ballet Blush"><img src="assets/blush.webp" alt="Pudra pembe badem manikür" loading="lazy" width="656" height="599"><span>Ballet Blush <span aria-hidden="true">+</span></span></button>
-        <button type="button" class="gallery-card" data-category="color" data-look="lavender" data-title="Lilac Dream"><img src="assets/lavender.webp" alt="Yumuşak lavanta manikür" loading="lazy" width="656" height="599"><span>Lilac Dream <span aria-hidden="true">+</span></span></button>
-        <button type="button" class="gallery-card" data-category="classic" data-look="pastel-french" data-title="Milky French"><img src="assets/pastel-french.webp" alt="Klasik French manikür" loading="lazy" width="656" height="600"><span>Milky French <span aria-hidden="true">+</span></span></button>
-        <button type="button" class="gallery-card" data-category="art" data-look="petal" data-title="Petal Pop"><img src="assets/petal.webp" alt="Pastel çiçek detaylı manikür" loading="lazy" width="656" height="600"><span>Petal Pop <span aria-hidden="true">+</span></span></button>
+        <button type="button" class="gallery-card" data-category="classic" data-look="blush"><img src="assets/blush.webp" alt="Pudra pembe badem manikür" loading="lazy" width="656" height="599"><span>Ballet Blush <span aria-hidden="true">↗</span></span></button>
+        <button type="button" class="gallery-card" data-category="color" data-look="lavender"><img src="assets/lavender.webp" alt="Yumuşak lavanta manikür" loading="lazy" width="656" height="599"><span>Lilac Dream <span aria-hidden="true">↗</span></span></button>
+        <button type="button" class="gallery-card" data-category="classic" data-look="pastel-french"><img src="assets/pastel-french.webp" alt="Klasik French manikür" loading="lazy" width="656" height="600"><span>Milky French <span aria-hidden="true">↗</span></span></button>
+        <button type="button" class="gallery-card" data-category="art" data-look="petal"><img src="assets/petal.webp" alt="Pastel çiçek detaylı manikür" loading="lazy" width="656" height="600"><span>Petal Pop <span aria-hidden="true">↗</span></span></button>
       </div>
-      <p class="section-note">Koleksiyondaki görseller stil ilhamı için hazırlanmış konsept çalışmalarıdır.</p>
+      <p class="section-note">Koleksiyon görselleri stil ilhamı için hazırlanmış konsept çalışmalarıdır.</p>
     </section>
 
-    <section class="booking" id="booking" aria-labelledby="booking-title">
-      <div class="booking-inner">
-        <div class="booking-intro reveal">
-          <p class="eyebrow"><span></span> SANA AYRILAN ZAMAN</p>
-          <h2 id="booking-title">Bir bakım molası,<br><em>tam sana göre.</em></h2>
-          <p>Bakımını seç, tercih ettiğin zamanı belirle ve randevunu nasıl planlayacağını keşfet.</p>
-          <div class="booking-status"><span class="status-dot"></span><span>Randevu arayüzü ön izlemesi<br><small>Canlı rezervasyonlar henüz açılmadı.</small></span></div>
-        </div>
-        <div class="booking-card">
-          <div class="booking-card-top"><span>PERI / RANDEVU</span><span id="step-counter">01 / 03</span></div>
-          <div class="progress-track" aria-hidden="true"><div id="booking-progress"></div></div>
-          <form id="appointment-form" novalidate>
-            <div class="booking-step" data-step="1">
-              <h3>Hangi bakım sana uygun?</h3>
-              <fieldset class="booking-services"><legend class="sr-only">Hizmet seç</legend>
-                <label><input type="radio" name="service" value="manicure"><span>Manikür</span><span class="radio-mark"></span></label>
-                <label><input type="radio" name="service" value="gel"><span>Kalıcı Oje</span><span class="radio-mark"></span></label>
-                <label><input type="radio" name="service" value="extension"><span>Protez Tırnak</span><span class="radio-mark"></span></label>
-                <label><input type="radio" name="service" value="art"><span>Nail Art</span><span class="radio-mark"></span></label>
-              </fieldset>
-            </div>
-            <div class="booking-step" data-step="2" hidden>
-              <h3>Hangi gün sana uygun?</h3>
-              <p class="booking-helper">Tarih ve saat seçimi örnektir; gerçek müsaitlik gösterilmez.</p>
-              <div class="calendar-nav"><button type="button" id="week-prev" aria-label="Önceki hafta">←</button><strong id="week-label"></strong><button type="button" id="week-next" aria-label="Sonraki hafta">→</button></div>
-              <div class="days" id="day-options" role="group" aria-label="Randevu tarihi"></div>
-              <div class="time-slots" id="time-options" role="group" aria-label="Randevu saati"></div>
-              <p class="selected-look" id="selected-look" hidden></p>
-            </div>
-            <div class="booking-step" data-step="3" hidden>
-              <h3>Planın hazır.</h3>
-              <dl class="booking-summary"><div><dt>Hizmet</dt><dd id="summary-service">—</dd></div><div><dt>Tarih</dt><dd id="summary-date">—</dd></div><div><dt>Saat</dt><dd id="summary-time">—</dd></div><div id="summary-look-row" hidden><dt>İlham</dt><dd id="summary-look">—</dd></div></dl>
-              <p class="booking-helper notice">Bu bir ön izlemedir. Seçimlerin stüdyoya iletilmez ve randevu oluşturulmaz.</p>
-            </div>
-            <p class="form-error" id="form-error" role="alert" hidden></p>
-            <div class="booking-controls"><button type="button" class="button button-secondary" id="back-step" hidden>← Geri</button><button type="button" id="next-step" class="button button-primary">Devam et <span aria-hidden="true">↗</span></button><button type="button" id="reset-booking" class="button button-primary" hidden>Yeniden planla <span aria-hidden="true">↗</span></button></div>
-          </form>
-        </div>
+    <section class="experience" id="experience" aria-labelledby="experience-title">
+      <div class="experience-photo"></div>
+      <div class="experience-copy reveal">
+        <p class="kicker">PERI DENEYİMİ</p>
+        <h2 id="experience-title">Sana ait, <em>güzel bir an.</em></h2>
+        <p>Peri’de amacımız, kişisel stiline eşlik eden sakin, özenli ve butik bir bakım deneyimi sunmak.</p>
+        <a href="#booking" class="button primary-button">Kendine zaman ayır <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
-    <section class="faq section-wrap" aria-labelledby="faq-title">
-      <div class="faq-title"><p class="eyebrow"><span></span> BİLMEN GEREKENLER</p><h2 id="faq-title">Sık sorulan <em>sorular.</em></h2></div>
+    <section class="faq editorial-wrap" aria-labelledby="faq-title">
+      <div class="section-intro"><p class="kicker">MERAK ETTİKLERİN</p><h2 id="faq-title">Sık sorulan <em>sorular.</em></h2></div>
       <div class="faq-list">
-        <details><summary>Randevu alabilir miyim?<span aria-hidden="true">+</span></summary><p>Şu anda randevu ekranının tasarımını keşfedebilirsin. Gerçek randevu alımı açılış bilgileri kesinleştiğinde etkinleşecek.</p></details>
-        <details><summary>Hizmet fiyatlarını nereden görebilirim?<span aria-hidden="true">+</span></summary><p>Kesin fiyat listesi ve hizmet içerikleri açılışla birlikte yayımlanacak.</p></details>
-        <details><summary>İlham koleksiyonundan bir tasarım seçebilir miyim?<span aria-hidden="true">+</span></summary><p>Evet. Beğendiğin stili ön izleme planına ekleyebilirsin. Görseller henüz gerçek stüdyo çalışmalarını temsil etmez.</p></details>
+        <details><summary>Ne zaman randevu alabilirim?<span aria-hidden="true">+</span></summary><p>Şimdilik randevu planlama deneyimini keşfedebilirsin. Gerçek rezervasyonlar açılış bilgileri kesinleştiğinde etkinleşecek.</p></details>
+        <details><summary>Hizmet fiyatlarını nereden öğrenebilirim?<span aria-hidden="true">+</span></summary><p>Hizmet menüsü ve kesin fiyatlar açılışla birlikte yayımlanacak.</p></details>
+        <details><summary>Beğendiğim bir tasarımı seçebilir miyim?<span aria-hidden="true">+</span></summary><p>İlham koleksiyonundan beğendiğin stili ön izleme planına ekleyebilirsin.</p></details>
       </div>
     </section>
   </main>
   <footer>
     <div class="footer-inner">
-      <a href="#top" class="footer-brand" aria-label="Ana sayfaya dön"><img src="assets/peri-logo.webp" alt="Peri VIP Nail Studio" width="110" height="110"><span>Peri VIP Nail Studio</span></a>
-      <div class="footer-links"><a href="#experience">Stüdyo</a><a href="#services">Hizmetler</a><a href="#inspiration">İlham</a><a href="#booking">Randevu</a></div>
-      <a href="#top" class="text-link">Yukarı dön ↑</a>
+      <a href="#top" class="footer-brand" aria-label="Ana sayfaya dön"><img src="assets/peri-logo.webp" alt="" width="75" height="75"><span>Peri VIP Nail Studio</span></a>
+      <div class="footer-links"><a href="#booking">Randevu</a><a href="#services">Hizmetler</a><a href="#inspiration">İlham</a><a href="#experience">Stüdyo</a></div>
+      <span class="copyright">© <span id="year">2026</span> Peri VIP Nail Studio<br>Açılış öncesi tasarım yayını.</span>
     </div>
-    <div class="footer-bottom"><span>© <span id="year">2026</span> Peri VIP Nail Studio.</span><span>Açılış öncesi tasarım yayını.</span></div>
   </footer>
-  <div class="mobile-booking-bar"><a href="#booking" class="button button-primary">Randevunu planla <span aria-hidden="true">↗</span></a></div>
+
+  <div class="mobile-booking-bar" hidden><a href="#booking" class="button primary-button">Randevunu planla <span aria-hidden="true">↗</span></a></div>
   <dialog id="look-dialog" class="look-dialog" aria-labelledby="look-title">
     <button type="button" class="dialog-close" aria-label="Görseli kapat">×</button>
     <img id="look-image" src="assets/blush.webp" alt="">
-    <div class="look-detail"><h2 id="look-title"></h2><p>Bu stili randevu ön izlemene ekle.</p><button id="choose-look" class="button button-primary" type="button">Bu stili seç <span aria-hidden="true">↗</span></button></div>
+    <div class="look-detail"><p class="kicker">İLHAM KOLEKSİYONU</p><h2 id="look-title"></h2><p>Bu stili planına ilham olarak ekle.</p><button id="choose-look" class="button primary-button" type="button">İlhamı ekle ve tarih seç <span aria-hidden="true">↗</span></button></div>
   </dialog>
-  <noscript><p class="noscript">Randevu ön izlemesi ve galeri filtreleri için JavaScript etkin olmalıdır.</p></noscript>
-  <script type="module" src="app.js"></script>
+  <noscript><p class="noscript">Randevu ön izlemesi için JavaScript etkin olmalıdır.</p></noscript>
+  <script type="module" src="app.js?v=atelier-06"></script>
 </body>
 </html>

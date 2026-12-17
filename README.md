@@ -1,6 +1,6 @@
 # Peri VIP Nail Studio
 
-Luxury nail studio design preview. Mobile-first, responsive Turkish interface with an editorial gallery and a three-step appointment selection prototype.
+Luxury nail studio design preview. Mobile-first, responsive Turkish interface with an editorial gallery and a date-first four-step appointment selection prototype.
 
 ## Run locally
 
@@ -15,8 +15,10 @@ Open http://localhost:4173.
 ## Phases
 - 01 — Brand and architecture: supplied gold logo, cinematic visual identity.
 - 02 — Responsive experience: optimized WebP campaign imagery, locally hosted fonts, progressive enhancement, accessible navigation and gallery.
-- 03 — Appointment preview: service, date/time sample and review; no booking is submitted and no personal data is collected.
+- 03 — Appointment preview: date, service, sample time and review; no booking is submitted and no personal data is collected.
 - 04 — QA and publishing.
+- 05 — Rose Milk pastel visual redesign.
+- 06 — Appointment-first cinematic layout and monthly date selection. Run `node scripts/verify.mjs` for the calendar and state tests.
 
 ## Before opening real appointments
 
