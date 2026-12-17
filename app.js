@@ -1,7 +1,7 @@
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const names = Object.freeze({manicure:"Manikür", gel:"Kalıcı Oje", extension:"Protez Tırnak", art:"Nail Art"});
-const looks = Object.freeze({nude:"Soft Nude", bordeaux:"Bordeaux", french:"Modern French", espresso:"Espresso Gold"});
+const looks = Object.freeze({blush:"Ballet Blush", lavender:"Lilac Dream", "pastel-french":"Milky French", petal:"Petal Pop"});
 const times = ["10:00","11:30","13:00","14:30","16:00","17:30"];
 const dayFormat = new Intl.DateTimeFormat("tr-TR",{weekday:"short",timeZone:"Europe/Istanbul"});
 const fullFormat = new Intl.DateTimeFormat("tr-TR",{day:"numeric",month:"long",year:"numeric",weekday:"long",timeZone:"Europe/Istanbul"});
@@ -103,7 +103,7 @@ $$(".gallery-card").forEach(btn=>btn.addEventListener("click",()=>{
 $(".dialog-close").addEventListener("click",()=>dialog.close());
 dialog.addEventListener("click",e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
 dialog.addEventListener("close",()=>{if(opener){opener.focus({preventScroll:true});opener=null;}});
-$("#choose-look").addEventListener("click",()=>{state.look=currentLook;opener=null;dialog.close();setService(currentLook==="espresso"?"art":currentLook==="french"?"extension":"gel");});
+$("#choose-look").addEventListener("click",()=>{state.look=currentLook;opener=null;dialog.close();setService(currentLook==="petal"?"art":currentLook==="pastel-french"?"extension":"gel");});
 if("IntersectionObserver" in window&&!reduced){
   const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}}),{threshold:.12});
   $$(".reveal").forEach(el=>observer.observe(el));
