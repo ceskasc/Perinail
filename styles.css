@@ -174,3 +174,103 @@ footer{padding:31px clamp(24px,6vw,84px);background:#f3e6ec;border-top:1px solid
   .booking{padding-inline:16px}.scene-copy{left:17px}.scene-title{font-size:40px}.step{font-size:10px;gap:4px}.step-number{height:19px;width:19px}.day-option{width:33px;height:33px}.calendar-grid{grid-auto-rows:33px}.booking-heading h1{font-size:40px}.gallery-card>span{font-size:19px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.js .reveal{opacity:1!important;transform:none!important}}
+
+
+/* PERI — cinematic editorial refinement, December 2026 */
+:root{--paper:#fffaf8;--rose-dark:#92536c;--rose:#bb829a;--line:#eadde1;--ease:cubic-bezier(.22,1,.36,1)}
+body{background:#fffaf8}
+.site-header{background:rgba(255,250,248,.87);border-bottom:1px solid rgba(151,95,118,.14);backdrop-filter:blur(24px) saturate(1.2)}
+.header-inner{height:82px}
+.brand img{filter:drop-shadow(0 3px 9px rgba(117,72,92,.08))}
+.header-link{letter-spacing:.035em}
+.appointment-scene{grid-template-columns:minmax(0,48%) minmax(0,52%);min-height:min(850px,calc(100svh - 82px));border-bottom:0}
+.scene-image{min-height:690px}
+.scene-picture img{object-position:center 46%;animation:scene-in 2s var(--ease) both}
+.scene-shade{background:linear-gradient(0deg,rgba(56,30,47,.66),rgba(80,43,63,.13) 56%,rgba(80,43,63,.06))}
+.scene-copy{bottom:clamp(65px,10vh,130px);left:clamp(36px,6vw,100px)}
+.scene-title{font-size:clamp(78px,8.3vw,144px);line-height:.83;letter-spacing:-.065em}
+.scene-subtitle{font-size:14px;letter-spacing:.015em}
+.booking{background:radial-gradient(ellipse at 88% 6%,rgba(244,219,229,.58),transparent 55%),linear-gradient(155deg,#fffaf8,#fbf2f3);padding:clamp(35px,5.4vw,90px)}
+.booking-content{max-width:515px}
+.booking-heading h1{font-size:clamp(53px,5.2vw,84px);line-height:.98}
+.booking-intro{line-height:1.7;max-width:360px}
+.booking-kicker{letter-spacing:.24em}
+.steps{margin-top:37px;margin-bottom:30px}
+.step-number{transition:background .25s,border-color .25s}
+.calendar-grid{grid-auto-rows:45px;gap:5px}
+.day-option{height:42px;width:42px;transition:transform .25s var(--ease),background .2s}
+.day-option[aria-pressed="true"]{box-shadow:0 6px 20px rgba(146,83,108,.19)}
+.calendar-nav{margin:8px 0}
+.booking-services label{padding:12px 8px;border-radius:0}
+.booking-services label img{border-radius:48% 48% 45% 45%;width:56px;height:56px}
+.booking-services label:has(input:checked){background:linear-gradient(90deg,rgba(238,211,223,.58),transparent 90%)}
+.button{border-radius:100px;min-height:55px;padding-inline:26px;box-shadow:0 7px 24px rgba(95,49,72,.08)}
+.primary-button{background:#8d4c68}
+.primary-button:hover{background:#713a53;transform:translateY(-2px)}
+.editorial-wrap{max-width:1440px;padding-top:clamp(90px,10vw,150px);padding-bottom:clamp(90px,10vw,150px)}
+.section-intro{margin-bottom:54px}
+.section-intro h2{letter-spacing:-.055em}
+.service-editorial{gap:clamp(48px,9vw,150px)}
+.service-image{overflow:hidden}
+.service-image img{aspect-ratio:4/4.5;object-fit:cover;transition:transform 1.1s var(--ease)}
+.service-image:hover img{transform:scale(1.035)}
+.service-list article{padding:28px 0}
+.service-list h3{font-size:clamp(33px,3vw,48px)}
+.service-list a{transition:transform .3s var(--ease),background .3s}
+.service-list a:hover{transform:rotate(45deg)}
+.inspiration{background:linear-gradient(180deg,#fcf3f5,#fffaf8 75%);max-width:none;padding-inline:max(6vw,calc((100vw - 1260px)/2))}
+.gallery-grid{gap:clamp(12px,2vw,30px)}
+.gallery-card{overflow:hidden}
+.gallery-card img{aspect-ratio:4/5;transition:transform .8s var(--ease),filter .5s}
+.gallery-card:hover img{transform:scale(1.045)}
+.gallery-card>span{position:relative;z-index:1;background:#fffaf8}
+.experience{min-height:560px}
+.experience-photo{background-position:center 44%;filter:brightness(.91)}
+.experience:before{background:linear-gradient(90deg,rgba(62,34,50,.8),rgba(75,42,59,.44) 55%,rgba(75,42,59,.08))}
+.experience-copy h2{font-size:clamp(64px,7vw,105px);letter-spacing:-.06em}
+.faq{padding-top:105px;padding-bottom:115px}
+.faq-list summary{font-size:15px;padding:25px 0}
+footer{background:#f6e9ed}
+@media(min-width:761px) and (max-width:1100px){
+.appointment-scene{grid-template-columns:44% 56%}
+.booking{padding:35px}
+.scene-title{font-size:clamp(65px,8vw,100px)}
+.calendar-grid{grid-auto-rows:39px}.day-option{height:38px;width:38px}
+}
+@media(max-width:760px){
+.header-inner{height:64px}
+.appointment-scene{display:flex;flex-direction:column;min-height:0}
+.scene-image{height:clamp(205px,57vw,330px);min-height:0}
+.scene-picture img{object-position:center 48%;animation:scene-in 1.4s var(--ease) both}
+.scene-shade{background:linear-gradient(90deg,rgba(69,39,56,.61),rgba(69,39,56,.1) 85%)}
+.scene-copy{left:24px;right:22px;bottom:28px}
+.scene-title{font-size:clamp(48px,12.5vw,76px);line-height:.88;letter-spacing:-.055em}
+.scene-subtitle{font-size:11px;margin-top:13px}
+.booking{padding:27px 22px 36px;background:linear-gradient(145deg,#fffaf8,#fbf1f5)}
+.booking-heading h1{font-size:clamp(45px,11vw,62px)}
+.booking-intro{font-size:12px;line-height:1.65}
+.steps{margin:23px 0 24px}
+.booking-step{min-height:0}
+.calendar-grid{grid-auto-rows:clamp(36px,10vw,43px);gap:2px}
+.day-option{height:min(10vw,42px);width:min(10vw,42px);font-size:13px}
+.booking-controls .button{border-radius:100px}
+.editorial-wrap{padding:75px 22px}
+.section-intro{margin-bottom:30px}
+.section-intro h2{font-size:clamp(48px,12vw,68px)}
+.service-editorial{gap:15px}
+.service-image{max-height:360px}
+.service-image img{aspect-ratio:1.4;max-height:340px;object-position:center 48%}
+.service-list article{padding:19px 0}
+.inspiration{padding-inline:20px}
+.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.gallery-card:nth-child(even){margin-top:0}
+.gallery-card img{aspect-ratio:4/4.6;max-height:260px}
+.gallery-card>span{font-size:clamp(17px,4.6vw,23px)}
+.experience{min-height:390px}
+.experience-copy{padding:65px 24px}
+.experience-copy h2{font-size:clamp(55px,12vw,75px)}
+.faq{padding-top:75px;padding-bottom:80px}
+.mobile-booking-bar:not([hidden]){background:rgba(255,250,248,.94);backdrop-filter:blur(20px)}
+}
+@media(max-width:380px){.booking{padding-inline:16px}.scene-image{height:210px}.scene-title{font-size:46px}.gallery-grid{gap:9px}.gallery-card>span{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.scene-picture img,.service-image img,.gallery-card img{animation:none;transition:none}}
