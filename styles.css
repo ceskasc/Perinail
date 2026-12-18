@@ -86,3 +86,17 @@ footer{background:#40313e}.footer-inner{padding-top:90px;padding-bottom:90px}
 }
 @media(max-width:370px){.scene-title{font-size:54px}.booking{padding-left:17px;padding-right:17px}.day-option{width:35px;height:35px}.price-group dt{font-size:10px}.price-group dd{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.scene-photography img{animation:none}}
+
+
+/* Gallery mobile repair: each tile owns its height; never inherit the source image's portrait dimensions. */
+.gallery-grid{align-items:start;grid-auto-rows:max-content}
+.gallery-card{min-width:0;align-self:start;display:flex;flex-direction:column;overflow:hidden}
+.gallery-card img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 45%;flex:none}
+.gallery-card>span{width:100%;min-width:0}
+@media(max-width:760px){
+ .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-flow:row;grid-auto-rows:max-content!important;align-items:start!important;gap:20px 12px!important}
+ .gallery-card{height:auto!important;min-height:0!important;align-self:start!important;display:flex!important;flex-direction:column!important}
+ .gallery-card img{width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:4/5!important;object-fit:cover!important;object-position:center 45%!important}
+ .gallery-card>span{font-size:clamp(14px,4vw,18px)!important;line-height:1.2!important;padding:10px 0 0!important;min-height:0!important;gap:6px}
+ .gallery-card>span span{flex:none}
+}
